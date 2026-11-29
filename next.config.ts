@@ -50,8 +50,9 @@ const vanity: [path: string, to: string, permanent: boolean][] = [
 const nextConfig: NextConfig = {
   reactCompiler: true,
   poweredByHeader: false,
-  // Tried experimental.inlineCss: Next embeds the styles twice per HTML page (style tag + page data)
-  // and again in every prefetch, which costs more bytes than the round trip it saves. Left off.
+  // The stylesheets go inside the HTML, so nothing blocks the first paint (on a slow phone they cost
+  // about 400ms). Next also repeats them in the page data; compressed, the second copy is nearly free.
+  experimental: { inlineCss: true },
   images: {
     formats: ["image/avif", "image/webp"],
     // 448 and 512 give phones (1.75x-2x screens, ~240 CSS px wide portrait) a right-sized file instead of 640px.
@@ -63,6 +64,8 @@ const nextConfig: NextConfig = {
   },
   turbopack: {
     root: __dirname,
+    // Next ships polyfills (Array.at, Object.hasOwn …) that every browser it targets already has.
+    resolveAlias: { "../build/polyfills/polyfill-module": "./src/lib/no-polyfills.js" },
   },
   async headers() {
     return [

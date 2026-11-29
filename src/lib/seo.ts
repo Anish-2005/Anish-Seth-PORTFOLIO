@@ -90,11 +90,12 @@ const personNode = {
   },
   worksFor: { "@id": ids.employer },
   alumniOf: { "@id": ids.school },
+  // No dates on these: only the year is known, and this data is part of the profile page, where search
+  // engines accept nothing less than a full date and time (and a made-up one would be wrong).
   hasCredential: certifications.map((c) => ({
     "@type": "EducationalOccupationalCredential",
     name: c.title,
     credentialCategory: "certificate",
-    dateCreated: c.year,
     recognizedBy: { "@type": "Organization", name: c.issuer },
   })),
   homeLocation: {

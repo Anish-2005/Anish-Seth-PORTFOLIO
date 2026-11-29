@@ -38,6 +38,11 @@ const mono = IBM_Plex_Mono({
   display: "swap",
   // Small labels only: loading them a moment later frees bandwidth for the hero portrait (the mobile LCP).
   preload: false,
+  // Until it arrives, stand in with a monospace of the same letter width (0.6em), so no line wraps
+  // differently and nothing below moves. The automatic fallback is based on Arial, which is narrower
+  // in places and wider in others.
+  adjustFontFallback: false,
+  fallback: ["Courier New", "Droid Sans Mono", "monospace"],
 });
 
 const title = `${siteConfig.name} · AI/ML Engineer`;

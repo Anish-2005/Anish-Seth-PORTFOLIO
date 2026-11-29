@@ -25,6 +25,8 @@ export const siteConfig = {
     profile.links.x,
     profile.links.instagram,
     profile.links.leetcode,
+    // The photography site names this same Person, so the two sites vouch for each other.
+    "https://photos.anishseth.in",
     "https://stackoverflow.com/users/27832882/anish-seth",
     "https://www.hackerrank.com/profile/anishseth0510",
     "https://www.geeksforgeeks.org/profile/anishse10t1",

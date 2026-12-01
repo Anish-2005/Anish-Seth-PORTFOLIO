@@ -50,7 +50,7 @@ const title = `${siteConfig.name} · AI/ML Engineer`;
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: { default: title, template: `%s · ${siteConfig.name}` },
-  description: siteConfig.description,
+  description: siteConfig.metaDescription,
   applicationName: siteConfig.name,
   keywords: [
     "Anish Seth",
@@ -87,7 +87,7 @@ export const metadata: Metadata = {
     type: "profile",
     url: siteConfig.url,
     title,
-    description: siteConfig.description,
+    description: siteConfig.metaDescription,
     siteName: siteConfig.name,
     locale: "en_US",
     firstName: "Anish",

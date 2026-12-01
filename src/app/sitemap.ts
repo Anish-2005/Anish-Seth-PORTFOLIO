@@ -1,10 +1,12 @@
 import type { MetadataRoute } from "next";
 
-import { featuredPhoto, photographyUpdated } from "@/data/photography";
+import { featuredPhoto, photographyUpdated, photoSeries } from "@/data/photography";
 import { projects } from "@/data/portfolio";
 import { abs, portrait } from "@/lib/seo";
 import { indexedNotes } from "@/lib/seo-content";
 import { siteConfig } from "@/lib/site.config";
+
+const portraitPhotos = photoSeries.flatMap((s) => s.photos).filter((p) => p.portrait);
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // A real "last changed" date: stamping every URL with the build time teaches crawlers to ignore lastmod.
@@ -23,7 +25,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: updated,
       changeFrequency: "monthly",
       priority: 0.9,
-      images: [portrait.url],
+      // Every portrait shown on the page (the "Photos of me" section), plus the main headshot.
+      images: [portrait.url, ...portraitPhotos.map((p) => abs(p.src))],
     },
     {
       // The résumé PDF gets indexed on its own, so a search for "Anish Seth resume" can land on it.

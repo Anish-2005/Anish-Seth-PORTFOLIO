@@ -6,6 +6,9 @@ export const siteConfig = {
   shortRole: "AI/ML Engineer",
   description:
     "Anish Seth is an AI/ML engineer in Kolkata who builds AI agents that work with real data, mostly on AWS Bedrock with LangGraph and MCP, plus full-stack apps in Next.js and FastAPI. National finalist at Smart India Hackathon and IDE Bootcamp.",
+  /** What search results show under the title: name first, under ~160 characters so it isn't cut off. */
+  metaDescription:
+    "Anish Seth is an AI/ML engineer in Kolkata who builds AI agents on AWS Bedrock with LangGraph and MCP, and a two-time Smart India Hackathon national finalist.",
   // Vercel serves the site on www (the apex redirects there), so www is the canonical address.
   url: "https://www.anishseth.in",
   locale: "en-US",
@@ -37,7 +40,7 @@ export const siteConfig = {
   /** The dedicated photography site. /photography introduces it and links there. */
   photoSite: { url: "https://photos.anishseth.in", host: "photos.anishseth.in" },
   /** Bump when page content changes; feeds sitemap lastmod (an honest date beats "now" on every build). */
-  updated: "2026-11-26",
+  updated: "2026-12-02",
   location: profile.location,
   resume: {
     label: "Résumé",

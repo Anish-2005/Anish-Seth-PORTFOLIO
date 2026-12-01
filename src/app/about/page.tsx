@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { About } from "@/components/sections/About";
 import { Experience } from "@/components/sections/Experience";
 import { FAQ } from "@/components/sections/FAQ";
+import { Portraits } from "@/components/sections/Portraits";
 import { Recognition } from "@/components/sections/Recognition";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { SubpageShell } from "@/components/site/SubpageShell";
@@ -13,7 +14,7 @@ import { abs, ids, ogDefaults, personRef } from "@/lib/seo";
 import { siteConfig } from "@/lib/site.config";
 
 const description =
-  "About Anish Seth: AI/ML engineer at Digital Alpha, B.Tech student at Techno Main Salt Lake in Kolkata, and a national finalist at Smart India Hackathon (twice) and IDE Bootcamp (twice).";
+  "About Anish Seth: AI/ML engineer at Digital Alpha, B.Tech student at Techno Main Salt Lake, Kolkata, and two-time Smart India Hackathon national finalist.";
 
 export const metadata: Metadata = {
   title: "About",
@@ -66,6 +67,7 @@ export default function AboutPage() {
         <Experience />
         <Recognition />
         <FAQ />
+        <Portraits pagePath="/about" />
       </div>
     </>
   );

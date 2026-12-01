@@ -34,9 +34,9 @@ export const siteConfig = {
     "https://www.hackerrank.com/profile/anishseth0510",
     "https://www.geeksforgeeks.org/profile/anishse10t1",
     "https://www.figma.com/@anishseth",
-    "https://www.facebook.com/anish.seth.313/",
+    "https://www.facebook.com/anishsethx",
   ],
-  twitter: "@AnishSeth170734",
+  twitter: "@AnishSethx",
   /** The dedicated photography site. /photography introduces it and links there. */
   photoSite: { url: "https://photos.anishseth.in", host: "photos.anishseth.in" },
   /** Bump when page content changes; feeds sitemap lastmod (an honest date beats "now" on every build). */

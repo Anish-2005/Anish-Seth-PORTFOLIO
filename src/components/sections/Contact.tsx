@@ -7,7 +7,7 @@ import { profile } from "@/data/portfolio";
 const socials = [
   { label: "LinkedIn", handle: "in/anishseth", href: profile.links.linkedin },
   { label: "GitHub", handle: "@Anish-2005", href: profile.links.github },
-  { label: "X", handle: "@AnishSeth170734", href: profile.links.x },
+  { label: "X", handle: "@AnishSethx", href: profile.links.x },
   { label: "LeetCode", handle: "Anish_Seth", href: profile.links.leetcode },
 ];
 

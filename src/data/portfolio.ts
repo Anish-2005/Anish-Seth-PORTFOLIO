@@ -582,7 +582,7 @@ export const faqs = [
   },
   {
     question: "Where is Anish Seth on social media?",
-    answer: "LinkedIn at linkedin.com/in/anishseth, X at @AnishSeth170734 and Instagram at @anishseth.in.",
+    answer: "LinkedIn at linkedin.com/in/anishseth, X at @AnishSethx and Instagram at @anishseth.in.",
   },
 ] as const;
 

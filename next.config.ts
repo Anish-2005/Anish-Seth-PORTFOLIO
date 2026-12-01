@@ -40,7 +40,7 @@ const vanity: [path: string, to: string, permanent: boolean][] = [
   ["/resume", profile.links.resume, false],
   ["/photos", "/photography", true],
   ["/discord", "https://discord.com/users/1245782193348018238", false],
-  ["/facebook", "https://www.facebook.com/anish.seth.313/", false],
+  ["/facebook", "https://www.facebook.com/anishsethx", false],
   ["/figma", "https://www.figma.com/@anishseth", false],
   ["/geeksforgeeks", "https://www.geeksforgeeks.org/profile/anishse10t1", false],
   ["/hackerrank", "https://www.hackerrank.com/profile/anishseth0510", false],

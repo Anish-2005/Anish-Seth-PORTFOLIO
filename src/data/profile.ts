@@ -24,7 +24,7 @@ export const profile = {
   links: {
     github: "https://github.com/Anish-2005",
     linkedin: "https://www.linkedin.com/in/anishseth",
-    x: "https://x.com/AnishSeth170734",
+    x: "https://x.com/AnishSethx",
     instagram: "https://www.instagram.com/anishseth.in/",
     leetcode: "https://leetcode.com/u/Anish_Seth/",
     resume: "/anish-seth-resume.pdf",

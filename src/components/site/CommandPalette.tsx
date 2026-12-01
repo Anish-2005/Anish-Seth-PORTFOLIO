@@ -85,7 +85,7 @@ const COMMANDS: Command[] = [
     [
       ["gh", "GitHub", "@Anish-2005", "github", profile.links.github],
       ["li", "LinkedIn", "in/anishseth", "linkedin", profile.links.linkedin],
-      ["x", "X / Twitter", "@AnishSeth170734", "x", profile.links.x],
+      ["x", "X / Twitter", "@AnishSethx", "x", profile.links.x],
       ["lc", "LeetCode", "Anish_Seth", "leetcode", profile.links.leetcode],
       ["ig", "Instagram", "@anishseth.in", "instagram", profile.links.instagram],
     ] as const

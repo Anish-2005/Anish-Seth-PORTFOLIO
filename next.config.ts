@@ -37,6 +37,7 @@ const vanity: [path: string, to: string, permanent: boolean][] = [
   ["/twitter", profile.links.x, false],
   ["/instagram", profile.links.instagram, false],
   ["/leetcode", profile.links.leetcode, false],
+  ["/linktree", profile.links.linktree, false],
   ["/resume", profile.links.resume, false],
   ["/photos", "/photography", true],
   ["/discord", "https://discord.com/users/1245782193348018238", false],

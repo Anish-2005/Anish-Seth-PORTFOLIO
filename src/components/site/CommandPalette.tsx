@@ -88,6 +88,7 @@ const COMMANDS: Command[] = [
       ["x", "X / Twitter", "@AnishSethx", "x", profile.links.x],
       ["lc", "LeetCode", "Anish_Seth", "leetcode", profile.links.leetcode],
       ["ig", "Instagram", "@anishseth.in", "instagram", profile.links.instagram],
+      ["lt", "Linktree", "linktr.ee/anishseth", "globe", profile.links.linktree],
     ] as const
   ).map(([id, label, hint, icon, href]) => ({
     id,

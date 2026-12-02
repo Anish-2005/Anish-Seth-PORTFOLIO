@@ -585,10 +585,15 @@
   }
 }
 
-/* Hero portrait rises into place after the wordmark settles */
+/*
+  Hero portrait rises into place after the wordmark settles. It starts fully transparent and waits a
+  moment, so the (preloaded) photo has arrived while it can't be seen: then the wordmark, drawn on the
+  first paint, stays the page's largest paint (PageSpeed's LCP). A photo that arrives after the fade
+  has begun becomes a later largest paint instead, which cost 3 points on PageSpeed.
+*/
 @media (prefers-reduced-motion: no-preference) {
   .portrait-in {
-    animation: portrait-in 1s var(--ease-out-expo) 0.05s both;
+    animation: portrait-in 1s var(--ease-out-expo) 0.2s both;
   }
 }
 @keyframes portrait-in {

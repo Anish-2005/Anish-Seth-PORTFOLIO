@@ -18,6 +18,7 @@ export const siteConfig = {
     instagram: profile.links.instagram,
     x: profile.links.x,
     leetcode: profile.links.leetcode,
+    linktree: profile.links.linktree,
     email: `mailto:${profile.email}`,
     website: "https://www.anishseth.in",
   },
@@ -28,6 +29,7 @@ export const siteConfig = {
     profile.links.x,
     profile.links.instagram,
     profile.links.leetcode,
+    profile.links.linktree,
     // The photography site names this same Person, so the two sites vouch for each other.
     "https://photos.anishseth.in",
     "https://stackoverflow.com/users/27832882/anish-seth",

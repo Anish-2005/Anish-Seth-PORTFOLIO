@@ -27,6 +27,7 @@ export const profile = {
     x: "https://x.com/AnishSethx",
     instagram: "https://www.instagram.com/anishseth.in/",
     leetcode: "https://leetcode.com/u/Anish_Seth/",
+    linktree: "https://linktr.ee/anishseth",
     resume: "/anish-seth-resume.pdf",
   },
 } as const;
